@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a Web Developer specializing in accessible and semantic web design.">
+    <meta name="author" content="Portfolio Owner">
+    <title>Home - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Home page">MyPortfolio</a>
+            </div>
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="main-content" role="main">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container">
+                <h1 id="hero-heading">Crafting Accessible Web Experiences</h1>
+                <p>Hello, I'm a web developer dedicated to building semantic and highly accessible websites.</p>
+                <a href="projects.html" class="btn btn-primary" aria-label="View my projects">View My Work</a>
+            </div>
+        </section>
+
+        <section class="features" aria-labelledby="features-heading">
+            <div class="container">
+                <h2 id="features-heading">What I Do</h2>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <h3>Semantic HTML</h3>
+                        <p>Writing clean, semantic HTML5 code that is easily readable by machines and humans alike.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Accessibility (A11Y)</h3>
+                        <p>Ensuring that interfaces are usable by everyone, regardless of their hardware, software, language, location, or ability.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Responsive Design</h3>
+                        <p>Creating layouts that adapt seamlessly to any device screen size, providing a great experience on mobile and desktop.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
+            <nav aria-label="Footer Navigation">
+                <ul class="footer-links">
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">GitHub</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">LinkedIn</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

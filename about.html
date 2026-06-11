@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About me - Web Developer specializing in accessible and semantic web design.">
+    <meta name="author" content="Portfolio Owner">
+    <title>About - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Home page">MyPortfolio</a>
+            </div>
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="main-content" role="main">
+        <div class="container">
+            <article aria-labelledby="about-heading" style="max-width: 800px; margin: 0 auto; padding-top: 2rem;">
+                <h1 id="about-heading">About Me</h1>
+                <p>
+                    I am a passionate web developer focused on building modern, performant, and 
+                    accessible web applications. I believe the web should be available to everyone, 
+                    and I strive strictly to follow WCAG guidelines and semantic HTML5 standards in every 
+                    project I build.
+                </p>
+                <p>
+                    My journey in web development started with a deep curiosity about how websites 
+                    function under the hood, and evolved into a commitment to delivering user experiences 
+                    that are robust and inclusive. Outside of code, I enjoy reading and helping others 
+                    learn about digital accessibility.
+                </p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
+            <nav aria-label="Footer Navigation">
+                <ul class="footer-links">
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">GitHub</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">LinkedIn</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

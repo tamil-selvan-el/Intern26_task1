@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects portfolio highlighting semantic and accessible web applications.">
+    <meta name="author" content="Portfolio Owner">
+    <title>Projects - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Home page">MyPortfolio</a>
+            </div>
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="main-content" role="main">
+        <div class="container" style="padding-top: 2rem;">
+            <h1 id="projects-heading">My Projects</h1>
+            <p>Explore some of the projects I've built focusing on best practices and accessibility.</p>
+            
+            <section aria-labelledby="projects-heading">
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <h2>Accessible E-commerce</h2>
+                        <p>A fully semantic storefront with keyboard-navigable carts, high contrast ratios, and ARIA live regions for updates.</p>
+                        <a href="#" class="btn btn-primary" aria-label="View Accessible E-commerce project details">View Project</a>
+                    </article>
+                    <article class="feature-card">
+                        <h2>Inclusive Dashboard</h2>
+                        <p>An analytics dashboard featuring data visualization optimized for screen readers and varied color vision.</p>
+                        <a href="#" class="btn btn-primary" aria-label="View Inclusive Dashboard project details">View Project</a>
+                    </article>
+                    <article class="feature-card">
+                        <h2>Semantic Blog Engine</h2>
+                        <p>A static site generator outputting clean HTML5 articles utilizing native reading mode structures.</p>
+                        <a href="#" class="btn btn-primary" aria-label="View Semantic Blog Engine project details">View Project</a>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
+            <nav aria-label="Footer Navigation">
+                <ul class="footer-links">
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">GitHub</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">LinkedIn</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
